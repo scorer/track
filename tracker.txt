@@ -1,0 +1,218 @@
+[
+  {
+    "name": "Mika Rosner",
+    "cn": "4L",
+    "glider": "LS4",
+    "comp": "SA Nationals Club class",
+    "flarm": [
+      "DDDEFD"
+    ]
+  },
+  {
+    "name": "Tuulianna Laukkanen",
+    "cn": "KD",
+    "glider": "LS3",
+    "comp": "SA Nationals Club class",
+    "flarm": [
+      "D00DE5"
+    ]
+  },
+  {
+    "name": "Bennie du Plessis",
+    "cn": "RE",
+    "glider": "ASW 20b",
+    "comp": "SA Nationals Club class",
+    "flarm": [
+      "DDBF98"
+    ]
+  },
+  {
+    "name": "Dicky Daly",
+    "cn": "MW",
+    "glider": "LS6",
+    "comp": "SA Nationals 15m/Combi Class",
+    "flarm": [
+      "4B4E4F"
+    ]
+  },  
+  {
+    "name": "Attie Jonker",
+    "cn": "AJ",
+    "glider": "JS3-18m",
+    "comp": "SA Nationals 18m/Open Class",
+    "flarm": [
+      "DDF170"
+    ]
+  },
+  {
+    "name": "John Coutts",
+    "cn": "BAT",
+    "glider": "JS1",
+    "comp": "SA Nationals 18m/Open Class",
+    "flarm": [
+      "DDEAA0",
+    ]
+  },
+  {
+    "name": "Benno Beesten",
+    "cn": "DL",
+    "glider": "Twin Shark",
+    "comp": "SA Nationals 18m/Open Class",
+    "flarm": [
+      "3E5EED",
+    ]
+  },
+  {
+    "name": "Anais Gaubert",
+    "cn": "EF",
+    "glider": "Duo Discus",
+    "comp": "SA Nationals 18m/Open Class",
+    "flarm": [
+      "D012CC"
+    ]
+  },
+  {
+    "name": "Sven Olivier",
+    "cn": "EG",
+    "glider": "JS1",
+    "comp": "SA Nationals 18m/Open Class",
+    "flarm": [
+      "009030"
+    ]
+  },
+  {
+    "name": "Uys Jonker",
+    "cn": "EN",
+    "glider": "Nimbus 4",
+    "comp": "SA Nationals 18m/Open Class",
+    "flarm": [
+      "D00D1D"
+    ]
+  },
+  {
+    "name": "Mike Tiffin",
+    "cn": "EVO",
+    "glider": "JS1",
+    "comp": "SA Nationals 18m/Open Class",
+    "flarm": [
+      "DDE9DF"
+    ]
+  },
+  {
+    "name": "Wayne Schmidt",
+    "cn": "EY",
+    "glider": "ASW 27",
+    "comp": "SA Nationals 18m/Open Class",
+    "flarm": [
+      "405E60"
+    ]
+  },
+  {
+    "name": "Findlay Smith",
+    "cn": "FJ",
+    "glider": "JS1",
+    "comp": "SA Nationals 18m/Open Class",
+    "flarm": [
+      "00A523"
+    ]
+  },
+  {
+    "name": "Phillip Jonker",
+    "cn": "JP",
+    "glider": "JS3-18m",
+    "comp": "SA Nationals 18m/Open Class",
+    "flarm": [
+      "D015F4"
+    ]
+  },
+  {
+    "name": "Albert Willemse",
+    "cn": "JR",
+    "glider": "JS3-18m/Open",
+    "comp": "SA Nationals 18m/Open Class",
+    "flarm": [
+      "D00F9A"
+    ]
+  },
+  {
+    "name": "Dolf Pretorius",
+    "cn": "KG",
+    "glider": "ASG32 Mi",
+    "comp": "SA Nationals 18m/Open Class",
+    "flarm": [
+      "6E44DA"
+    ]
+  },
+  {
+    "name": "Lourens Goudriaan",
+    "cn": "LG",
+    "glider": "JS3-18m",
+    "comp": "SA Nationals 18m/Open Class",
+    "flarm": [
+      "D00B4A"
+    ]
+  },
+  {
+    "name": "Pasi Pulkkinen",
+    "cn": "ML",
+    "glider": "JS3-18m",
+    "comp": "SA Nationals 18m/Open Class",
+    "flarm": [
+      "D02146"
+    ]
+  },
+  {
+    "name": "Oscar Goudriaan",
+    "cn": "OG",
+    "glider": "JS3-18m/Open",
+    "comp": "SA Nationals 18m/Open Class",
+    "flarm": [
+      "DDF0FD"
+    ]
+  },
+  {
+    "name": "Peter Farrell",
+    "cn": "PF2",
+    "glider": "JD3-18m",
+    "comp": "SA Nationals 18m/Open Class",
+    "flarm": [
+      "D017BF"
+    ]
+  },
+  {
+    "name": "Mark Holliday",
+    "cn": "PM",
+    "glider": "Ventus 2ct",
+    "comp": "SA Nationals 18m/Open Class",
+    "flarm": [
+      "085107"
+    ]
+  },
+  {
+    "name": "Rene Lans",
+    "cn": "PN",
+    "glider": "JS1c",
+    "comp": "SA Nationals 18m/Open Class",
+    "flarm": [
+      "D024F3"
+    ]
+  },
+  {
+    "name": "Rob Tiffin",
+    "cn": "RT",
+    "glider": "JS3-18m",
+    "comp": "SA Nationals 18m/Open Class",
+    "flarm": [
+      "7CAE95"
+    ]
+  },
+  {
+    "name": "Bronwen Klaas",
+    "cn": "XF",
+    "glider": "JS1",
+    "comp": "SA Nationals 18m/Open Class",
+    "flarm": [
+      "DDED7B"
+    ]
+    }
+]
